@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AgeCalc Pro</string>
+    <string name="app_full_title">AgeCalc Pro – Age &amp; Date Calculator</string>
+    <string name="app_tagline">Calculate Age with Accuracy</string>
+</resources>

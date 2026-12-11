@@ -1,0 +1,6 @@
+{
+  "name": "AgeCalc Pro",
+  "description": "Offline Age & Date Calculator with Age Eligibility, Retirement, Date Difference, Date Add/Subtract, Birthday Reminders, PDF/CSV Export, and 13 Indian Languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
